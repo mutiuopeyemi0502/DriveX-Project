@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+    color: red;
+    height: 70px;
+    box-shadow: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 8%;
+    z-index: 1000;
+   background-color: black;
+   border-bottom-left-radius: 10px;
+   border-bottom-right-radius: 10px;
+   border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+   
+}
+
+.logo{
+    padding-left:200px;
+    align-items: center;
+    justify-items: center;
+    background-color: black;
+    display: flex;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo-img{
+    padding-right: 500px;
+    padding-right: 10px;
+    height: auto;
+    width: 80px;
+    margin: 5px;
+}
+
+.nav-links{
+    display: flex;
+    padding-right: 50px;
+    background-color: black;
+    font-size: 13px;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a{
+    background-color: black;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.nav-links a:hover{
+    color: red;
+    transition: 0.2s;
+}
+
+.btn1-1{
+    border: 0.9px solid black;
+    border-radius: 6px;
+    padding: 8px 12px;
+    list-style: none;
+    color: red;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.2s;
+    background-color: white;
+}
+
+.btn1-1:hover{
+    color: white;
+    background-color: red; 
+    transition: 0.2s;
+}
+
+.hero{
+    width: 100%;
+    position: relative;
+    height: 100vh;
+    background: url(HD-wallpaper-white-car-car-white.jpg) no-repeat center/cover;
+    border-bottom-left-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+}
+
+.welcome-content{
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 9%;
+    text-align: left;
+}
+
+.welcome-text{
+    max-width: 800px;
+    color: white;
+    z-index: 2;
+}
+
+.highlight{
+    color: red;
+}
+
+.welcome-text h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    align-items: center;
+    padding-left: 110px;
+}
+
+.welcome-text p{
+    font-size: 1.2rem;
+    line-height: 1.7;
+}
+
+.hero-btn{
+    display: inline-block;
+    padding: 15px 35px;
+    background: black;
+    color: white;
+    font-size: 1.0rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 5px;
+    padding-left: 50px;
+}
+
+
+#hero2{
+    width: 50%;
+    position: relative;
+    height: 90vh;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 0;
+}
+
+.container h1{
+    text-align: center;
+    color: black;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.container p{
+    color: black;
+    font-size: 18px;
+    line-height: 1.6;
+    padding-left: 30px;
+}
+
+.image-box{
+    padding-right: 500px;
+    padding-right: 10px;
+    height: auto;
+    width: 50px;
+    margin: 5px;
+}
+
+#contact{
+    text-align: center;
+}
+
+.social-links{
+    background-color:  rgba(0, 0, 0, 0.6);
+    height: 100px;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.social-links img{
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+
+.footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    margin-top: 4px;
+
+}
